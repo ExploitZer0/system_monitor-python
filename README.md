@@ -1,1 +1,1 @@
-# system_monitor-python
+pip install psutil matplotlib numpy
